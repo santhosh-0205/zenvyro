@@ -1,0 +1,36 @@
+.slide {
+    height: 100vh;
+    width: 150px;
+    background-color: rgb(2, 2, 2);
+    position: fixed;
+    top: 13.5%;
+    color: white;
+
+}
+
+.slidebar-content a {
+    text-decoration: none;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    color: white;
+
+}
+
+.slidebar-bottom-content {
+    position: absolute;
+    top: 70%;
+
+}
+
+.slidebar-bottom-content a {
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+    color: white;
+    margin-left: 20px;
+
+
+}

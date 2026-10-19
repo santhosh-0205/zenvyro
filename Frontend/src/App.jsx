@@ -8,6 +8,7 @@ import Landing from './common/landing.jsx'
 import Login from './common/login.jsx'
 import Signup from './common/signup.jsx'
 import Devdashboard from './developers/Devdashboard'
+import Home from './home.jsx'
 
 
 function App() {
@@ -17,8 +18,8 @@ function App() {
     <>
       <BrowserRouter>
      <Routes>
-
-          <Route path='/' element={<Landing />}/>
+          <Route path='/' element={<Home/>}/>
+          <Route path='/Landing' element={<Landing />}/>
           <Route path='/Login' element={< Login/>}/>
           <Route path='/Signup' element={< Signup/>}/>
           <Route path='/Devdashboard' element={< Devdashboard/>}/>

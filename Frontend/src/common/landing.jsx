@@ -1,6 +1,7 @@
 import React from 'react'
 import './landing.css'
 import Zenvyro from './zenvyrologo.png'
+import { NavLink } from 'react-router-dom'
 
 function landing() {
   return (
@@ -30,9 +31,9 @@ function landing() {
 
     <div>
 
-      <button className=' topbar-login-btn'>Login</button>
+      <NavLink to ="/login" className=' topbar-login-btn'>Login</NavLink>
 
-         <button className=' topbar-signup-btn'>Sign up</button>
+        <NavLink to ="/signup" className=' topbar-signup-btn'>Signup</NavLink>
     </div>
 
    </header>
