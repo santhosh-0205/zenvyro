@@ -1,10 +1,12 @@
 import React from 'react'
-import Landing from './common/landing'
+import Navbar from './components/navbar'
 import Sidebar from './components/sidebar'
+import Landing from './common/landing'
 
 function home() {
   return (
     <>
+    < Navbar/>
     < Landing/>
     < Sidebar/>
     

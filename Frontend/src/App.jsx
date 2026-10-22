@@ -4,11 +4,12 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 // import './App.css'
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-import Landing from './common/landing.jsx'
+import Navbar from './components/navbar.jsx'
 import Login from './common/login.jsx'
 import Signup from './common/signup.jsx'
 import Devdashboard from './developers/Devdashboard'
 import Home from './home.jsx'
+import Landing from './common/landing.jsx'
 
 
 function App() {
@@ -19,9 +20,11 @@ function App() {
       <BrowserRouter>
      <Routes>
           <Route path='/' element={<Home/>}/>
-          <Route path='/Landing' element={<Landing />}/>
+          <Route path='/Navbar' element={<Navbar />}/>
           <Route path='/Login' element={< Login/>}/>
           <Route path='/Signup' element={< Signup/>}/>
+          <Route path='/Landing' element={< Landing/>}/>
+
           <Route path='/Devdashboard' element={< Devdashboard/>}/>
 
 

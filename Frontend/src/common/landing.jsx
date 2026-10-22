@@ -1,46 +1,30 @@
 import React from 'react'
-import './landing.css'
-import Zenvyro from './zenvyrologo.png'
-import { NavLink } from 'react-router-dom'
+import '../styles/landing.css'
+import LandingPic from './landingpagepic.jpeg'
 
 function landing() {
-  return (
-   <>
+    return (
+        <>
+            <div className='landing-box'>
+
+                <div className='landing-head-content'>
+                    <h1 className='landing-page-head-content-0'>Find the right talent.</h1>
+                    <h1 className='landing-page-head-content-1'>Bring your ideas to life.</h1>
+                </div>
+                <p className='landing-page-para'>Hire trusted freelancers for your project and <br></br> get high-quality word, on time and within budget</p>
+
+                <button className='lading-page-getstart-btn'>Get Started</button>
+                <button className='landing-page-join-as-developer-btn'>Join as Developer</button>
+                    <img src={LandingPic} alt="Landing demo picture" className='landing-page-picture' />
 
 
-   <header className='topbar'>
-    <img src={Zenvyro} alt="Project-Logo" className='project-logo-icon' />
-    <h2 className='topbar-head'>ENVYRO</h2>
-    <ul className='topbar-content-head'>
+            </div>
 
-     <div id='topbar-content-options'>
-       <select className='topbar-content-option'>
-        <option value="" ><li><a href="">Home</a></li></option>
-      </select>
-      <select className='topbar-content-option'>
-         <option value="" ><li><a href="">Theme</a></li></option>
-      </select>
-      <select className='topbar-content-option'>
-        <option value="" ><li><a href="">Explore</a></li></option>
-      </select>
-     </div>
-    
-    </ul>
-     <input type="search" placeholder='Search....'  className='top-searchbar'/>
-    
 
-    <div>
 
-      <NavLink to ="/login" className=' topbar-login-btn'>Login</NavLink>
 
-        <NavLink to ="/signup" className=' topbar-signup-btn'>Signup</NavLink>
-    </div>
-
-   </header>
-   
-   
-   </>
-  )
+        </>
+    )
 }
 
 export default landing
