@@ -48,7 +48,7 @@
 }
 .landing-page-join-as-developer-btn{
     padding: 15px;
-    width: 15%;
+    width: 12%;
     border-radius: 80px;
     position: absolute;
     top: 55%;
@@ -57,6 +57,8 @@
     color: blue;
     font-weight: 700;
     cursor: pointer;
+    text-decoration: none;
+
 
 }
 .landing-page-join-as-developer-btn:hover{

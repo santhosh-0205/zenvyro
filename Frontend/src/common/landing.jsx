@@ -1,6 +1,7 @@
 import React from 'react'
 import '../styles/landing.css'
 import LandingPic from './landingpagepic.jpeg'
+import { NavLink } from 'react-router-dom'
 
 function landing() {
     return (
@@ -13,8 +14,10 @@ function landing() {
                 </div>
                 <p className='landing-page-para'>Hire trusted freelancers for your project and <br></br> get high-quality word, on time and within budget</p>
 
+
+                    <NavLink to ="/Devsignup" className='landing-page-join-as-developer-btn'>Join as Developer</NavLink>
                 <button className='lading-page-getstart-btn'>Get Started</button>
-                <button className='landing-page-join-as-developer-btn'>Join as Developer</button>
+   
                     <img src={LandingPic} alt="Landing demo picture" className='landing-page-picture' />
 
 
