@@ -1,9 +1,12 @@
 import React from 'react'
 import '../styles/login.css'
+import BackgroundImage from '../styles/bg.jpg'
 function login() {
-  return (
+  return (  
     <>
+      <div className='background-property'>
 
+        <img src={BackgroundImage} alt='background- property-loginpage' className='background-property-image'></img>
 
       <div className='loginpage-box'>
 
@@ -11,7 +14,7 @@ function login() {
 
         <div className='login-content'>
 
-          <input type="email" placeholder='Enter your email'  className='login-email' required />
+          <input type="email" placeholder='Enter your email or mobile no'  className='login-email' required />
           <input type="password" placeholder='Enter your Password' className='login-pass' />
 
            <p className='login-links'><a href="" className='login-forget-link'>forget password?</a><a href="/signup" className='login-signup-link'>signup</a></p>
@@ -23,6 +26,7 @@ function login() {
         </div>
 
 
+      </div>
       </div>
 
 

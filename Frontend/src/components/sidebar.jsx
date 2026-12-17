@@ -14,9 +14,8 @@ function sidebar() {
             <ul className='slidebar-content'>
                 <li><a href="" >Profile</a></li>
                 <li><a href="" >Dashboard</a></li>
-                <li><a href="" >Message</a></li>
-                <li><a href="" >Filemanager</a></li>
-                <li><a href="" >Portfolio</a></li>
+               
+     
                
             </ul>
             <ul className='slidebar-bottom-content'>

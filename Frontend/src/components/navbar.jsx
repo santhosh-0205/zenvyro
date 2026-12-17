@@ -12,29 +12,12 @@ function landing() {
     <img src={Zenvyro} alt="Project-Logo" className='project-logo-icon' />
     <h2 className='topbar-head'>ENVYRO</h2>
     <ul className='topbar-content-head'>
+      <li><a href="">Home</a></li>
+      <li><a href="">Find Talent</a></li>
+      <li><a href="">How its Work</a></li>
+      <li><a href="">About</a></li>
 
-     <div id='topbar-content-options'>
-       <select className='topbar-content-option'>
-        <option value="" ><li><a href="">Home</a></li></option>
-      </select>
-      <select className='topbar-content-option'>
-         <option value="" ><li><a href="">Categories</a></li></option>
-      </select>
-      <select className='topbar-content-option'>
-        <option value="" ><li><a href="">Features</a></li></option>
-      </select>
-       <select className='topbar-content-option'>
-        <option value="" ><li><a href="">Pricing</a></li></option>
-      </select>
-       <select className='topbar-content-option'>
-        <option value="" ><li><a href="">Contact</a></li></option>
-      </select>
-     </div>
-    
-    </ul>
-     <input type="search" placeholder='Search....'  className='top-searchbar'/>
-    
-
+</ul>
     <div>
 
       <NavLink to ="/login" className=' topbar-login-btn'>Login</NavLink>

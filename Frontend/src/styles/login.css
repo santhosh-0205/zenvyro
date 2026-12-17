@@ -1,18 +1,24 @@
+.background-property-image{
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+}
+
 .loginpage-box{
     height: 500px;
     width: 500px;
-    background-color: rgb(188, 187, 187);
+    background-color: transparent;
     position: absolute;
     top: 18%;
     left: 35%;
-    border: none;
-    border-radius: 10px;
-    box-shadow: 0px 1px 20px 10px rgb(91, 91, 91);
+    border: 2px solid rgb(50, 15, 36);
+    box-shadow: 1px 1px 15px 4px ;
+    border-radius: 15px;
 }
 .login-page-head{
     text-align: center;
     margin-top: 20px;
-    color: rgb(62, 61, 61);
+    color:white;
 }
 .login-content{
     position: absolute;
@@ -25,6 +31,7 @@
     padding: 15px;
     border: none;
     border-radius: 5px;
+    margin-top: 15px;
 }
 .login-pass{
     width: 90%;
@@ -37,22 +44,33 @@
 .login-submit-btn{
     padding: 15px;
     border: none;
-    border-radius: 5px;
+    border-radius: 30px;
     width: 60%;
-    margin-top: 15px;
+    margin-top: 55px;
     margin-left: 20%;
     cursor: pointer;
-    font-weight: 600;
-    color:  rgb(62, 61, 61);
+    font-weight: 900;
+    color:  rgb(64, 57, 57);
+}
+.login-submit-btn:hover{
+    background-color: rgb(53, 7, 36);
+    color: white;
+   
 }
 .login-links{
     margin-top: 10px;
     margin-left: 10px;
+
 }
 .login-forget-link{
     text-decoration: none;
+    color: blue;
+    font-weight: 600;
 }
 .login-signup-link{
     margin-left: 10px;
     text-decoration: none;
+     color:blue;
+    font-weight: 600;
+
 }

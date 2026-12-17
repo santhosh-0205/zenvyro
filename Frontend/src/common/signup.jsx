@@ -1,10 +1,13 @@
 import React from 'react'
 import '../styles/signup.css'
+import BGsignup from '../styles/bg.jpg'
 
 
 function signup() {
   return (
     <>
+    <div className='signup-page-BG'>
+      <img src={BGsignup} alt="Background-imge"  className='signup-bg-image'></img>
       <div className='signuppage-box'>
 
         <h1 className='signup-page-head'>Signup</h1>
@@ -22,6 +25,7 @@ function signup() {
           </div>
 
         </div>
+      </div>
       </div>
     </>
   )

@@ -1,7 +1,7 @@
 .slide {
     height: 100vh;
-    width: 150px;
-    background-color: rgb(2, 2, 2);
+    width: 100px;
+  background-color: rgb(26, 76, 89);
     position: fixed;
     top: 13.5%;
     color: white;

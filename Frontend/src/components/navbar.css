@@ -8,7 +8,7 @@
 .topbar {
     height: 100px;
     width: 100%;
-    background-color: black;
+     background-color:transparent;
     position:fixed;
     
 
@@ -40,21 +40,20 @@
     display: flex;
     justify-content: center;
     position: absolute;
-    left: 20%;
+    left: 35%;
     top: 40px;
 
 }
-.topbar-content-option {
+.topbar-content-head li a{
     padding: 10px;
     background-color: transparent;
     color: white;
     border: none;
-    margin-right: 10px;
+    margin-right: 15px;
     margin-top: -30px;
    font-weight: 600;
-}
-.topbar-content-head li a{
-    list-style: none;
+     list-style: none;
+    text-decoration: none;
 }
 
 .top-searchbar {
@@ -80,7 +79,7 @@
     border-radius: 30px;
     color: white;
     font-weight: 700;
-    background-color: transparent;
+  background-color: rgb(64, 16, 43);
     cursor: pointer;
     text-decoration: none;
     text-align: center;
@@ -98,7 +97,7 @@
     top: 25%;
     border: 2px solid white;
     border-radius: 30px;
-    background-color: black;
+    background-color: rgb(64, 16, 43);
     color: white;
     font-weight: 700;
     cursor: pointer;

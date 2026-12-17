@@ -1,18 +1,25 @@
+.signup-bg-image{
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
 .signuppage-box{
     height: 500px;
     width: 500px;
-    background-color: rgb(188, 187, 187);
+    background-color:transparent;
     position: absolute;
     top: 18%;
     left: 35%;
     border: none;
-    border-radius: 10px;
-    box-shadow: 0px 1px 20px 10px rgb(91, 91, 91);
+     box-shadow: 1px 1px 15px 4px ;
+    border-radius: 15px;
 }
 .signup-page-head{
     text-align: center;
     margin-top: 20px;
-    color: rgb(62, 61, 61);
+    color: rgb(255, 255, 255);
 }
 .signup-content{
     position: absolute;
@@ -21,55 +28,68 @@
     
 }
 .signup-name{
-      width: 90%;
+      width: 70%;
     padding: 15px;
     border: none;
     border-radius: 5px;
+    margin-left: 40px;
+    margin-top: 5px;
 
 }
 
 .signup-email{
-   width: 90%;
-    padding: 15px;
-    border: none;
-    border-radius: 5px;
-    margin-top: 20px;
-}
-.signup-number{
-       width: 90%;
-    padding: 15px;
-    border: none;
-    border-radius: 5px;
-    margin-top: 20px;
-
-}
-.signup-pass{
-    width: 90%;
+   width: 70%;
     padding: 15px;
     border: none;
     border-radius: 5px;
     margin-top: 25px;
+     margin-left: 40px;
+}
+.signup-number{
+       width: 70%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 30px;
+    margin-left:40px ;
+
+}
+.signup-pass{
+    width: 70%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 30px;
+    margin-left: 40px;
 
 }
 .signup-submit-btn{
     padding: 15px;
     border: none;
-    border-radius: 5px;
+    border-radius: 30px;
     width: 60%;
     margin-top: 15px;
-    margin-left: 20%;
+    margin-left: 15%;
     cursor: pointer;
     font-weight: 600;
-    color:  rgb(62, 61, 61);
+    color:  white;
+    background-color: rgb(99, 28, 97);
+}
+.signup-submit-btn:hover{
+    background-color: white;
+    color: black;
+
 }
 .signup-links{
     margin-top: 10px;
-    margin-left: 10px;
+    margin-left: 45px;
 }
 .signup-forget-link{
     text-decoration: none;
+    color: blue;
 }
 .signup-signup-link{
     margin-left: 10px;
     text-decoration: none;
+    color: blue;
 }

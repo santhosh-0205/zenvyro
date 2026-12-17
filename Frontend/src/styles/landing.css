@@ -1,71 +1,94 @@
-.landing-box{
-    height: 700px;
-    width: 90.2%;
-    
-    position: absolute;
-    top: 13.7%;
-    left: 9.8%;
-    z-index: -1;
-    font-family: sans-serif;
-}
-.landing-head-content{
-    position: absolute;
-    left: 10%;
-    top: 30%;
-}
-.landing-page-head-content-0{
-    padding: 1px;
-}
-.landing-page-head-content-1{
-        color: blue;
-}
-.landing-page-para{
-    position: absolute;
-    top: 42.7%;
-    left: 10%;
-    font-size: larger;
-    color: rgb(39, 39, 39);
-    font-weight: 500;
+.full-body-bg-image {
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
 
 }
-.lading-page-getstart-btn{
-    padding: 15px;
-    width: 15%;
-    border: none;
-    border-radius: 80px;
+
+.landing-box {
+    height: 100vh;
+    width: 100%;
+
     position: absolute;
-    top: 55%;
-    left: 10%;
-    background-color: blue;
-    border: 3px solid blue;
+
+
+    z-index: -1;
+
+}
+
+.landing-head-content {
+    position: absolute;
+    left: 20%;
+    top: 25%;
+    font-family: "Manrope", sans-serif;
+    font-size: xx-large;
+
+}
+
+.landing-page-head-content-0 {
+    color: #D5CEA3;
+    padding: 0px;
+}
+
+.landing-page-head-content-1 {
+    color: #D5CEA3;
+}
+
+.landing-page-para {
+    position: absolute;
+    top: 45.7%;
+    left: 20%;
+    font-size: x-large;
+    color: #E5E5CB;
+
+
+}
+
+.lading-page-getstart-btn{
+    width: 12%;
+    padding: 15px;
+    position: absolute;
+    left: 24%;
+    top: 60%;
+    border: 2px solid rgb(255, 254, 254);
+    border-radius: 30px;
     color: white;
     font-weight: 700;
+  background-color: rgb(64, 16, 43);
     cursor: pointer;
+    text-decoration: none;
+    text-align: center;
 }
+
 .lading-page-getstart-btn:hover{
-    background-color: rgb(250, 250, 250);
-    color: blue;
+     background-color: white;
+    color: black;
 }
-.landing-page-join-as-developer-btn{
+
+.landing-page-join-as-developer-btn {
     padding: 15px;
     width: 12%;
     border-radius: 80px;
     position: absolute;
-    top: 55%;
-    left: 27%;
-    border: 3px solid blue;
-    color: blue;
+    top: 60%;
+    left: 40%;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
     font-weight: 700;
     cursor: pointer;
     text-decoration: none;
+    text-align: center;
 
 
 }
-.landing-page-join-as-developer-btn:hover{
-    background-color: blue;
+
+.landing-page-join-as-developer-btn:hover {
+    background-color: rgb(64, 16, 43);
     color: white;
 }
-.landing-page-picture{
+
+.landing-page-picture {
     height: 400px;
     width: 600px;
     position: absolute;
