@@ -13,7 +13,7 @@ function landing() {
                     <h1 className='landing-page-head-content-0'>Find the right talent.</h1>
                     <h1 className='landing-page-head-content-1'>Bring your ideas to life.</h1>
                 </div>
-                <p className='landing-page-para'>Hire trusted freelancers for your project and <br></br> get high-quality word, on time and within budget..</p>
+                <p className='landing-page-para'>Hire trusted freelancers for your project and <br></br> get high-quality work, on time and within budget..</p>
 
 
                     <NavLink to ="/Devsignup" className='landing-page-join-as-developer-btn'>Join as Developer</NavLink>
