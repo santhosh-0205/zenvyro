@@ -1,0 +1,228 @@
+.devdashboard-head-container{
+    margin-left: 10%;
+    margin-top: 52px;
+}
+.devdashboard-head{
+    color: rgb(72, 21, 51);
+}
+.devdashboard-project-upload-btn{
+    width: 20%;
+    padding: 10px;
+    position: absolute;
+    right: 10px;
+    top: 55px;
+    border-radius: 10px;
+    border: none;
+    background-color:  rgb(64, 16, 43);
+    color: white;
+    font-weight: 600;
+    text-decoration: none ;
+    text-align: center;
+    cursor: pointer;
+}
+.devdashboard-project-upload-btn:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid rgb(64, 16, 43) ;
+}
+.devdashboard-box1{
+    height: 200px;
+    width: 30%;
+    border: 2px solid black;
+    border-radius: 5px;
+    position: absolute;
+    top: 35%;
+    left: 15%;
+}
+.Web-image{
+    height: 100px;
+    width: 200px;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+.devdashboard-box1-content{
+   position: absolute;
+   left: 55%;
+   bottom: 140px;
+  
+}
+.devdashboard-box1 p{
+     position: absolute;
+   left: 55%;
+   bottom: 100px;
+  
+
+}
+.devdashboard-box1-btn{
+    width: 25%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    right: 5px;
+    top: 150px;
+    background-color:  rgb(64, 16, 43);
+    color: white;
+    font-weight: 600;
+}
+.devdashboard-box1-btn:hover{
+    background-color: white;
+    color: rgb(0, 0, 0);
+
+}
+.devdashboard-box2{
+     height: 200px;
+    width: 30%;
+    border: 2px solid black;
+    border-radius: 5px;
+    position: absolute;
+    top: 35%;
+    left: 55%;
+
+}
+.devdashboard-box2-content{
+   position: absolute;
+   left: 55%;
+   bottom: 140px;
+  
+}
+.devdashboard-box2 p{
+     position: absolute;
+   left: 55%;
+   bottom: 100px;
+  
+
+}
+.devdashboard-box2-btn{
+    width: 25%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    right: 5px;
+    top: 150px;
+    background-color:  rgb(64, 16, 43);
+    color: white;
+    font-weight: 600;
+}
+.devdashboard-box2-btn:hover{
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+.devdashboard-box3{
+     height: 200px;
+    width: 30%;
+    border: 2px solid black;
+    border-radius: 5px;
+    position: absolute;
+    top: 65%;
+    left: 15%;
+
+}
+.devdashboard-box3-content{
+   position: absolute;
+   left: 55%;
+   bottom: 140px;
+  
+}
+.devdashboard-box3 p{
+     position: absolute;
+   left: 55%;
+   bottom: 100px;
+  
+
+}
+.devdashboard-box3-btn{
+    width: 25%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    right: 5px;
+    top: 150px;
+    background-color:  rgb(64, 16, 43);
+    color: white;
+    font-weight: 600;
+}
+.devdashboard-box3-btn:hover{
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+
+.devdashboard-box4{
+     height: 200px;
+    width: 30%;
+    border: 2px solid black;
+    border-radius: 5px;
+    position: absolute;
+    top: 65%;
+    left: 55%;
+}
+.devdashboard-box4-content{
+   position: absolute;
+   left: 55%;
+   bottom: 140px;
+  
+}
+.devdashboard-box4 p{
+     position: absolute;
+   left: 55%;
+   bottom: 100px;
+  
+
+}
+.devdashboard-box4-btn{
+    width: 25%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    right: 5px;
+    top: 150px;
+    background-color:  rgb(64, 16, 43);
+    color: white;
+    font-weight: 600;
+}
+.devdashboard-box4-btn:hover{
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+.devdashboard-moving-bar{
+    height: 40px;
+    width: 30%;
+    box-shadow: 1px 1px 10px 5px black;
+    border-radius: 10px;
+    position: absolute;
+    top: 100%;
+    left: 35%;
+}
+.moving-bar1-btn{
+    height: 20px;
+    width: 30px;
+    border: 3px solid black;
+    border-radius: 5px;
+    margin-left: 40px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.moving-bar2-btn{
+    height: 20px;
+    width: 30px;
+    border: 3px solid black;
+    border-radius: 5px;
+    margin-left: 100px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.moving-bar3-btn{
+    height: 20px;
+    width: 30px;
+    border: 3px solid black;
+    border-radius: 5px;
+    margin-left: 100px;
+    margin-top: 10px;
+    cursor: pointer;
+    text-align: center;
+}
+
+

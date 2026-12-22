@@ -11,6 +11,7 @@ import Devdashboard from './developers/Devdashboard'
 import Home from './home.jsx'
 import Landing from './common/landing.jsx'
 import Devsignup from './developers/Devsignup.jsx'
+import Devprojectdetails from './developers/Devprojectdetails.jsx'
 
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
           <Route path='/Landing' element={< Landing/>}/>
           <Route path='/Devdashboard' element={< Devdashboard/>}/>
           <Route path='/Devsignup' element={< Devsignup/>}/>
+          <Route path='/Devprojectdetails' element={< Devprojectdetails/>}/>
 
 
 
