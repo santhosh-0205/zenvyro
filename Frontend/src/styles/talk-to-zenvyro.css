@@ -1,0 +1,403 @@
+.talk-zenvyro {
+  --talk-primary: #6d28d9;
+  --talk-dark: #17151f;
+  --talk-muted: #706c7b;
+  width: 100vw;
+  min-height: 100vh;
+  margin-left: calc(50% - 50vw);
+  overflow: hidden;
+  background: #fbfafd;
+  color: var(--talk-dark);
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  text-align: left;
+}
+
+.talk-zenvyro *,
+.talk-zenvyro *::before,
+.talk-zenvyro *::after {
+  box-sizing: border-box;
+}
+
+.talk-zenvyro__hero {
+  position: relative;
+  max-width: 1240px;
+  min-height: 440px;
+  margin: 0 auto;
+  padding: 50px 24px 75px;
+  overflow: hidden;
+}
+
+.talk-zenvyro__hero::before {
+  position: absolute;
+  top: -190px;
+  right: -100px;
+  width: 470px;
+  height: 470px;
+  border-radius: 50%;
+  background: rgba(109, 40, 217, 0.11);
+  content: "";
+  filter: blur(45px);
+}
+
+.talk-zenvyro__back {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 55px;
+  color: #514c59;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.talk-zenvyro__back svg {
+  width: 16px;
+  height: 16px;
+}
+
+.talk-zenvyro__hero-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.talk-zenvyro__hero-copy > p,
+.talk-zenvyro__eyebrow {
+  margin: 0 0 11px;
+  color: var(--talk-primary);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.talk-zenvyro__hero-copy h1 {
+  margin: 0;
+  color: var(--talk-dark);
+  font-size: clamp(46px, 6vw, 72px);
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+}
+
+.talk-zenvyro__hero-copy h1 em {
+  color: var(--talk-primary);
+  font-family: Georgia, serif;
+  font-weight: 500;
+}
+
+.talk-zenvyro__hero-copy > span {
+  display: block;
+  max-width: 660px;
+  margin-top: 20px;
+  color: var(--talk-muted);
+  font-size: 15px;
+  line-height: 1.72;
+}
+
+.talk-zenvyro__hero-badge {
+  position: absolute;
+  right: 24px;
+  bottom: 70px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 15px;
+  border: 1px solid #e7e3ed;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 14px 32px rgba(35, 25, 50, 0.09);
+  color: #504b59;
+  font-size: 10px;
+}
+
+.talk-zenvyro__hero-badge svg {
+  width: 18px;
+  height: 18px;
+  color: var(--talk-primary);
+}
+
+.talk-zenvyro__content {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 28px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px 100px;
+}
+
+.talk-zenvyro__info,
+.talk-zenvyro__form-card {
+  border: 1px solid #e7e3ed;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 14px 38px rgba(35, 25, 50, 0.07);
+}
+
+.talk-zenvyro__info {
+  padding: 35px;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(109, 40, 217, 0.14), transparent 32%),
+    #fff;
+}
+
+.talk-zenvyro__info h2,
+.talk-zenvyro__form-card h2 {
+  margin: 0 0 12px;
+  color: var(--talk-dark);
+  font-size: 29px;
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+
+.talk-zenvyro__info > p:nth-child(3),
+.talk-zenvyro__form-card > p:nth-child(3) {
+  margin: 0;
+  color: var(--talk-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.talk-zenvyro__details {
+  display: grid;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.talk-zenvyro__details > a,
+.talk-zenvyro__details > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #ece8f0;
+  border-radius: 12px;
+  background: #fbfafd;
+  color: #504b59;
+  text-decoration: none;
+}
+
+.talk-zenvyro__details > a > span,
+.talk-zenvyro__details > div > span {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 11px;
+  background: #eee7ff;
+  color: var(--talk-primary);
+}
+
+.talk-zenvyro__details svg {
+  width: 18px;
+  height: 18px;
+}
+
+.talk-zenvyro__details div div {
+  display: grid;
+  gap: 3px;
+}
+
+.talk-zenvyro__details small {
+  color: #918d99;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.talk-zenvyro__details strong {
+  font-size: 11px;
+}
+
+.talk-zenvyro__note {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #ecfaf3;
+  color: #147249;
+}
+
+.talk-zenvyro__note svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.talk-zenvyro__note p {
+  margin: 0;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.talk-zenvyro__form-card {
+  padding: 36px;
+}
+
+.talk-zenvyro__form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.talk-zenvyro__form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.talk-zenvyro__message {
+  grid-column: span 2;
+}
+
+.talk-zenvyro__form-grid label > span {
+  color: #403b48;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.talk-zenvyro__form-grid b {
+  color: #d14343;
+}
+
+.talk-zenvyro__form-grid input,
+.talk-zenvyro__form-grid textarea {
+  width: 100%;
+  border: 1px solid #ddd8e4;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--talk-dark);
+  font: inherit;
+  font-size: 12px;
+}
+
+.talk-zenvyro__form-grid input {
+  height: 48px;
+  padding: 0 14px;
+}
+
+.talk-zenvyro__form-grid textarea {
+  padding: 13px 14px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.talk-zenvyro__form-grid input:focus,
+.talk-zenvyro__form-grid textarea:focus {
+  border-color: var(--talk-primary);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.12);
+}
+
+.talk-zenvyro__form-grid input[aria-invalid="true"],
+.talk-zenvyro__form-grid textarea[aria-invalid="true"] {
+  border-color: #d14343;
+}
+
+.talk-zenvyro__form-grid small {
+  color: #c23838;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.talk-zenvyro__success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 12px 14px;
+  border: 1px solid #b8e8ce;
+  border-radius: 9px;
+  background: #ecfaf3;
+  color: #147249;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.talk-zenvyro__success svg {
+  width: 17px;
+  height: 17px;
+}
+
+.talk-zenvyro__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 49px;
+  margin-top: 21px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--talk-primary);
+  box-shadow: 0 10px 24px rgba(109, 40, 217, 0.2);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.talk-zenvyro__submit:hover {
+  background: #5420ad;
+}
+
+.talk-zenvyro__submit svg {
+  width: 17px;
+  height: 17px;
+}
+
+@media (max-width: 900px) {
+  .talk-zenvyro__content {
+    grid-template-columns: 1fr;
+  }
+
+  .talk-zenvyro__hero-badge {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: fit-content;
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 620px) {
+  .talk-zenvyro__hero {
+    padding: 35px 18px 55px;
+  }
+
+  .talk-zenvyro__back {
+    margin-bottom: 42px;
+  }
+
+  .talk-zenvyro__hero-copy h1 {
+    font-size: 43px;
+  }
+
+  .talk-zenvyro__content {
+    padding: 0 18px 70px;
+  }
+
+  .talk-zenvyro__info,
+  .talk-zenvyro__form-card {
+    padding: 28px 22px;
+  }
+
+  .talk-zenvyro__form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .talk-zenvyro__message {
+    grid-column: auto;
+  }
+
+  .talk-zenvyro__submit {
+    width: 100%;
+  }
+}
