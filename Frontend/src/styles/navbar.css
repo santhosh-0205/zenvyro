@@ -273,7 +273,14 @@
   font-weight: 650;
 }
 
-.auction-navbar__profile > button {
+.auction-navbar__profile-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.auction-navbar__profile-actions a,
+.auction-navbar__profile-actions button {
   width: 100%;
   height: 42px;
   border: 1px solid #ddd8e4;
@@ -283,10 +290,26 @@
   font: inherit;
   font-size: 12px;
   font-weight: 750;
+  text-align: center;
+  text-decoration: none;
   cursor: pointer;
 }
 
-.auction-navbar__profile > button:hover {
+.auction-navbar__profile-actions a {
+  display: grid;
+  place-items: center;
+  border-color: #6d28d9;
+  background: #6d28d9;
+  color: #fff;
+}
+
+.auction-navbar__profile-actions a:hover {
+  border-color: #5420ad;
+  background: #5420ad;
+  color: #fff;
+}
+
+.auction-navbar__profile-actions button:hover {
   border-color: #6d28d9;
   color: #6d28d9;
 }

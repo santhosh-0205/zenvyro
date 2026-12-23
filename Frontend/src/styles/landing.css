@@ -5,6 +5,7 @@
   width: 100vw;
   min-height: 100vh;
   margin-left: calc(50% - 50vw);
+  padding-top: 82px;
   overflow: hidden;
   background: #fbfafd;
   color: var(--auction-dark);
@@ -955,6 +956,10 @@
 }
 
 @media (max-width: 620px) {
+  .auction-home {
+    padding-top: 72px;
+  }
+
   .auction-home__nav {
     height: 74px;
   }

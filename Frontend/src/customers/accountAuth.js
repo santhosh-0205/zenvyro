@@ -14,7 +14,35 @@ export function getStoredAccount() {
   }
 }
 
+export async function authenticateStoredAccount(email, password) {
+  const account = getStoredAccount()
+  if (
+    !account ||
+    typeof account.email !== 'string' ||
+    account.email.toLowerCase() !== email.trim().toLowerCase()
+  ) {
+    return null
+  }
+
+  const passwordHash = await hashPassword(password)
+  return account.passwordHash === passwordHash ? account : null
+}
+
 export function storeAccount(account) {
   localStorage.setItem('zenvyroAccount', JSON.stringify(account))
+  window.dispatchEvent(new Event('zenvyro-account-updated'))
+}
+
+export function updateStoredAccount(updates) {
+  const account = getStoredAccount()
+  if (!account) return null
+
+  const updatedAccount = { ...account, ...updates }
+  storeAccount(updatedAccount)
+  return updatedAccount
+}
+
+export function clearStoredAccount() {
+  localStorage.removeItem('zenvyroAccount')
   window.dispatchEvent(new Event('zenvyro-account-updated'))
 }

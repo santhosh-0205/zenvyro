@@ -12,6 +12,7 @@ import About from './customers/about.jsx'
 import BrowseProjects from './customers/BrowseProjects.jsx'
 import HowItWorks from './customers/HowItWorks.jsx'
 import TalkToZenvyro from './customers/TalkToZenvyro.jsx'
+import CustomerDashboard from './customers/CustomerDashboard.jsx'
 
 
 function AppRoutes() {
@@ -30,6 +31,7 @@ function AppRoutes() {
           <Route path='/BrowseProjects' element={< BrowseProjects/>}/>
           <Route path='/HowItWorks' element={< HowItWorks/>}/>
           <Route path='/TalkToZenvyro' element={< TalkToZenvyro/>}/>
+          <Route path='/Dashboard' element={< CustomerDashboard/>}/>
           <Route path='/Devdashboard' element={< Devdashboard/>}/>
           <Route path='/Devsignup' element={< Devsignup/>}/>
           <Route path='/Devprojectdetails' element={< Devprojectdetails/>}/>

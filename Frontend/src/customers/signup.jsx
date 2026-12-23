@@ -7,6 +7,7 @@ import { hashPassword, storeAccount } from './accountAuth'
 const initialForm = {
   name: '',
   email: '',
+  phone: '',
   password: '',
   confirmPassword: '',
   terms: false,
@@ -37,6 +38,11 @@ function Signup({ isModal = false, onClose }) {
       nextErrors.email = 'Enter your email address.'
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) {
       nextErrors.email = 'Enter a valid email address.'
+    }
+    if (!form.phone.trim()) {
+      nextErrors.phone = 'Enter your phone number.'
+    } else if (!/^[+\d][\d\s()-]{6,}$/.test(form.phone.trim())) {
+      nextErrors.phone = 'Enter a valid phone number.'
     }
     if (!form.password) {
       nextErrors.password = 'Create a password.'
@@ -69,13 +75,23 @@ function Signup({ isModal = false, onClose }) {
     storeAccount({
       name: form.name.trim(),
       email: form.email.trim(),
+      phone: form.phone.trim(),
       type: 'customer',
       passwordHash,
+      registeredAt: new Date().toISOString(),
+      avatar: '',
+      activities: [
+        {
+          title: 'Account created',
+          detail: 'Your Zenvyro customer account is ready.',
+          timestamp: new Date().toISOString(),
+        },
+      ],
     })
 
     window.setTimeout(() => {
       if (isModal && onClose) onClose()
-      navigate('/Landing')
+      navigate('/Dashboard')
     }, 700)
   }
 
@@ -135,6 +151,19 @@ function Signup({ isModal = false, onClose }) {
             aria-invalid={Boolean(errors.email)}
           />
           {errors.email && <small>{errors.email}</small>}
+        </label>
+
+        <label className="signup-form__field">
+          <span>Phone number</span>
+          <input
+            type="tel"
+            name="phone"
+            value={form.phone}
+            onChange={updateField}
+            placeholder="+1 555 000 0000"
+            aria-invalid={Boolean(errors.phone)}
+          />
+          {errors.phone && <small>{errors.phone}</small>}
         </label>
 
         <label className="signup-form__field">

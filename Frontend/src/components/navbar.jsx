@@ -140,9 +140,14 @@ function Navbar() {
             </div>
           </dl>
 
-          <button type="button" onClick={() => setIsProfileOpen(false)}>
-            Close profile
-          </button>
+          <div className="auction-navbar__profile-actions">
+            <NavLink to="/Dashboard" onClick={() => setIsProfileOpen(false)}>
+              Open dashboard
+            </NavLink>
+            <button type="button" onClick={() => setIsProfileOpen(false)}>
+              Close profile
+            </button>
+          </div>
         </section>
       )}
 

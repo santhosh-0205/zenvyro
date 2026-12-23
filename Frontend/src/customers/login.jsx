@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { NavLink, useNavigate } from 'react-router-dom'
 import { FiAlertCircle, FiArrowRight, FiCheck, FiEye, FiEyeOff, FiLogIn, FiX } from 'react-icons/fi'
 import '../styles/login.css'
-import { getStoredAccount, hashPassword, storeAccount } from './accountAuth'
+import { authenticateStoredAccount, storeAccount } from './accountAuth'
 
 function Login() {
   const navigate = useNavigate()
@@ -40,14 +40,9 @@ function Login() {
       return
     }
 
-    const account = getStoredAccount()
-    const passwordHash = await hashPassword(form.password)
+    const account = await authenticateStoredAccount(form.email, form.password)
 
-    if (
-      !account ||
-      account.email.toLowerCase() !== form.email.trim().toLowerCase() ||
-      account.passwordHash !== passwordHash
-    ) {
+    if (!account) {
       setErrors({})
       setSubmitted(false)
       setLoginError(true)
@@ -57,10 +52,9 @@ function Login() {
     setErrors({})
     setSubmitted(true)
     storeAccount(account)
-
-    window.setTimeout(() => {
-      navigate(account.type === 'developer' ? '/Devdashboard' : '/Landing')
-    }, 700)
+    navigate(account.type === 'developer' ? '/Devdashboard' : '/Dashboard', {
+      replace: true,
+    })
   }
 
   return (
